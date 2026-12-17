@@ -41,7 +41,7 @@
     "react": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/node-notifier": "8.0.5",
     "@types/react": "19.3.3",
     "tsup": "9.0.0",
